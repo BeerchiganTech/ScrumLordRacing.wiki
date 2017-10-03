@@ -1,3 +1,0 @@
-Descriptor
-
-Map Image
