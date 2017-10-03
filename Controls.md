@@ -1,3 +1,6 @@
+[Main Page](https://github.com/BeerchiganTech/ScrumLordRacing/wiki/main)
+***
+
 Accelerate - W / [Up Arrow]
 
 Reverse - S / [Down Arrow]
