@@ -1,4 +1,4 @@
-[Main Page](https://github.com/BeerchiganTech/ScrumLordRacing/wiki/main)
+[Main Page](https://github.com/BeerchiganTech/ScrumLordRacing/wiki)
 ***
 
 Accelerate - W / [Up Arrow]
